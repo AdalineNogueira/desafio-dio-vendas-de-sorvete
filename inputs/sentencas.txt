@@ -1,0 +1,5 @@
+Sentenças:
+1.O modelo funcionou bem? 
+2.O modelo permite concluir que existe uma relação significativa entre as variáveis explicativas e a variável resposta?
+3.O modelo apresentou um bom ajuste aos dados, indicando que explica bem a variabilidade da variável dependente?
+4.As variável de vendas apresentara coeficiente estatisticamente significativos, indicando que exercem influência real sobre a variável dependente- temperatura?

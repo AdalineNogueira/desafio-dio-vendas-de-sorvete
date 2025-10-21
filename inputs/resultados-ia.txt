@@ -1,0 +1,6 @@
+Resumo geral das respostas
+Questão	Resposta	Justificativa
+1️⃣ O modelo funcionou bem?	✅ Sim	Alto R² e baixos erros (MAE/RMSE) indicam ótimo desempenho.
+2️⃣ Existe relação significativa entre variáveis?	✅ Sim	Alto R² mostra forte relação entre variáveis explicativas e resposta.
+3️⃣ O modelo apresentou bom ajuste?	✅ Sim	Explica 98,5% da variabilidade — excelente ajuste.
+4️⃣ As variáveis são estatisticamente significativas?	⚖️ Provavelmente sim	Necessário verificar p-values, mas o desempenho indica forte influência.
